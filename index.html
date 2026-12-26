@@ -27,84 +27,25 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header wrap">
-    <a class="home" href="#top">Shariq Kazi</a>
+    <a class="home" href="index.html">Shariq Kazi</a>
     <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#maths">Maths</a>
-      <a href="#interests">Interests</a>
-      <a href="#contact">Contact</a>
+      <a href="about.html">About</a>
+      <a href="maths.html">Maths</a>
+      <a href="interests.html">Interests</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero wrap" id="top">
+    <section class="hero wrap">
       <p class="intro">I’m a maths enthusiast based in Riyadh.</p>
       <h1>Shariq Kazi</h1>
-    </section>
-
-    <section class="row wrap" id="about">
-      <h2>About</h2>
-      <div class="body">
-        <p class="lead">I’m Bangladeshi, and I was born in Riyadh, the city I still call home today.</p>
-        <p>I love maths, and I study it simply because it fascinates me. When I’m not working through a problem, I’m usually playing sports or gaming.</p>
-      </div>
-    </section>
-
-    <section class="row wrap" id="maths">
-      <h2>Maths</h2>
-      <div class="body">
-        <p class="lead">My biggest project right now is preparing for the International Mathematical Olympiad.</p>
-        <p>I’m in the early stages and excited for the road ahead. I’m building my foundations with the Introduction series from Art of Problem Solving (AoPS).</p>
-        <h3>What I’m studying</h3>
-        <ul class="list">
-          <li>Number Theory</li>
-          <li>Counting &amp; Probability</li>
-          <li>Geometry</li>
-        </ul>
-        <article class="problem">
-          <h3>A problem I like: Ronaldo’s MVP match</h3>
-          <p>Imagine that Ronaldo, the legendary Real Madrid striker, has scored so many goals in a single match that the club’s ancient scoreboard can’t show the total in normal numbers. It’s an MVP performance if ever there was one! The scoreboard counts in base 12, and his total for the match is a 71777-digit base 12 number.</p>
-          <p>The commentators can only see the last five digits on the screen: 71777.</p>
-          <p>Ronaldo wants to know if his goals from the match could be made up entirely of hat-tricks. In other words, is the total a multiple of 3? Find a quick way to decide without reading all 71777 digits.</p>
-          <details>
-            <summary>Solution</summary>
-            <p>You only need the last digit.</p>
-            <p>In base 12, every digit except the last stands for a multiple of 12: the places are worth 12, 12², 12³ and so on. So if the last digit is <i>d</i>, the total can be written as</p>
-            <p class="equation">N = 12<i>k</i> + <i>d</i></p>
-            <p>for some whole number <i>k</i>. Since 12 = 3 × 4, the 12<i>k</i> part is always a multiple of 3. That means N is a multiple of 3 exactly when <i>d</i> is.</p>
-            <p>Here the last digit is 7, and 7 = 3 × 2 + 1, so the total leaves a remainder of 1. <strong>It is not a multiple of 3</strong>, so it can’t be made up entirely of hat-tricks. Two more goals would fix that!</p>
-          </details>
-        </article>
-      </div>
-    </section>
-
-    <section class="row wrap" id="interests">
-      <h2>Interests</h2>
-      <div class="body">
-        <p class="lead">Away from the books, I love to play.</p>
-        <dl class="list">
-          <div><dt>Sports</dt><dd>Football and basketball</dd></div>
-          <div><dt>Favourite team</dt><dd>Liverpool FC</dd></div>
-          <div><dt>Gaming</dt><dd>A favourite way to unwind</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="row wrap" id="contact">
-      <h2>Contact</h2>
-      <div class="body">
-        <p class="lead">Want to talk maths, sports or games? I’d love to hear from you!</p>
-        <dl class="list">
-          <div><dt>Email</dt><dd><a class="link" href="mailto:shariqthapro@gmail.com">shariqthapro@gmail.com</a></dd></div>
-          <div><dt>GitHub</dt><dd><a class="link" href="https://github.com/shariqkazi1">shariqkazi1</a></dd></div>
-        </dl>
-      </div>
     </section>
   </main>
 
   <footer class="wrap">
     <span>© 2026 Shariq Kazi</span>
-    <a href="#top">Back to top</a>
+    <a href="about.html">Next: About</a>
   </footer>
 </body>
 </html>

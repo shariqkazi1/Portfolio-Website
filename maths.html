@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maths | Shariq Kazi</title>
+  <meta name="description" content="How Shariq Kazi is preparing for the International Mathematical Olympiad, plus a problem to try.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="canonical" href="https://shariqkazi1.github.io/maths.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shariqkazi1.github.io/maths.html">
+  <meta property="og:title" content="Maths | Shariq Kazi">
+  <meta property="og:description" content="How Shariq Kazi is preparing for the International Mathematical Olympiad, plus a problem to try.">
+  <meta property="og:image" content="https://shariqkazi1.github.io/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shariq Kazi, a maths enthusiast based in Riyadh">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="home" href="index.html">Shariq Kazi</a>
+    <nav aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="maths.html" aria-current="page">Maths</a>
+      <a href="interests.html">Interests</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page wrap">
+      <h1>Maths</h1>
+      <div class="body">
+        <p class="lead">My biggest project right now is preparing for the International Mathematical Olympiad.</p>
+        <p>I’m in the early stages and excited for the road ahead. I’m building my foundations with the Introduction series from Art of Problem Solving (AoPS).</p>
+        <h2>What I’m studying</h2>
+        <ul class="list">
+          <li>Number Theory</li>
+          <li>Counting &amp; Probability</li>
+          <li>Geometry</li>
+        </ul>
+        <article class="problem">
+          <h2>A problem I like: Real Madrid’s all-time goals</h2>
+          <p>Imagine adding up every goal scored by every player in Real Madrid’s entire history. In this story, the total is so enormous that the club’s ancient scoreboard can’t show it in normal numbers. The scoreboard counts in base 12, and the all-time total is a 71777-digit base 12 number.</p>
+          <p>The commentators can only see the last five digits on the screen: 71777.</p>
+          <p>The club wants to know if its all-time total could be made up entirely of hat-tricks. In other words, is the total a multiple of 3? Find a quick way to decide without reading all 71777 digits.</p>
+          <details>
+            <summary>Solution</summary>
+            <p>You only need the last digit.</p>
+            <p>In base 12, every digit except the last stands for a multiple of 12: the places are worth 12, 12², 12³ and so on. So if the last digit is <i>d</i>, the total can be written as</p>
+            <p class="equation">N = 12<i>k</i> + <i>d</i></p>
+            <p>for some whole number <i>k</i>. Since 12 = 3 × 4, the 12<i>k</i> part is always a multiple of 3. That means N is a multiple of 3 exactly when <i>d</i> is.</p>
+            <p>Here the last digit is 7, and 7 = 3 × 2 + 1, so the total leaves a remainder of 1. <strong>It is not a multiple of 3</strong>, so it can’t be made up entirely of hat-tricks. Two more goals would fix that!</p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Shariq Kazi</span>
+    <a href="interests.html">Next: Interests</a>
+  </footer>
+</body>
+</html>
